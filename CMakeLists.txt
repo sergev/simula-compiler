@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.5)
 project(cim)
 
+include(GNUInstallDirs)
+
 # By default, build for release with debug info.
 if(NOT CMAKE_BUILD_TYPE)
     set(CMAKE_BUILD_TYPE "RelWithDebInfo" CACHE STRING

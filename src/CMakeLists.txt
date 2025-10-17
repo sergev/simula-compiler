@@ -50,4 +50,4 @@ add_executable(gnucim
     "${CMAKE_CURRENT_BINARY_DIR}/parser.c"
 )
 target_link_libraries(gnucim PUBLIC m)
-install(TARGETS gnucim DESTINATION bin)
+install(TARGETS gnucim RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
