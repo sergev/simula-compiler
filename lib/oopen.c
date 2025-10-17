@@ -22,8 +22,6 @@
 
 /* RUNTIME rutiner for klassen outfile  skrevet i c. */
 
-FILE *fopen ();
-
 /******************************************************************************
                                          BOOLEAN PROCEDURE OPEN              */
 
