@@ -25,7 +25,6 @@
 
 /* Run time rutiner for klassen INFILE */
 
-FILE *fopen ();
 
 /******************************************************************************
                                          BOOLEAN PROCEDURE ENDFILE           */
