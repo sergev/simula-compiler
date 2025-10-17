@@ -256,8 +256,10 @@ add_library(cim STATIC
 #
 # Install the library.
 #
-install(TARGETS cim DESTINATION lib)
-install(FILES libcim-atr.a DESTINATION lib)
-install(FILES cim.h DESTINATION include)
+install(TARGETS cim
+    ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR})
+install(FILES libcim-atr.a DESTINATION ${CMAKE_INSTALL_LIBDIR})
+install(FILES cim.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 
 #TODO: install simfile.o simenvir.o

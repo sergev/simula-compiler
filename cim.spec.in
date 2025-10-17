@@ -22,7 +22,7 @@ quasi-paralell execution and a framework for doing simulations.
 %build
 CFLAGS=-O2 LDFLAGS=-s ./configure --prefix=$RPM_BUILD_ROOT/usr --enable-dump=yes
 #CFLAGS=-O2 LDFLAGS=-s ./configure --prefix=/usr --enable-dump=yes
-(cd src; make libdir=/usr/lib includedir=/usr/include)
+(cd src; make libdir="@CMAKE_INSTALL_FULL_LIBDIR@" includedir="@CMAKE_INSTALL_FULL_INCLUDEDIR@")
 make all
 
 %install

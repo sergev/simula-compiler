@@ -30,8 +30,8 @@
 #define SCFLAGS "-g -O2"
 #define SLDFLAGS ""
 #define SLIBS "-lm "
-#define LIBDIR "/usr/local/lib"
-#define INCLUDEDIR "/usr/local/include"
+#define LIBDIR "@CMAKE_INSTALL_FULL_LIBDIR@"
+#define INCLUDEDIR "@CMAKE_INSTALL_FULL_INCLUDEDIR@"
 
 #define WL_FLAG "-Wl,"
 #define LINK_STATIC_FLAG ""
